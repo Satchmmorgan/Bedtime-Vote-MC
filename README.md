@@ -20,7 +20,7 @@ This mod allows players to circumvent the vanilla night skipping process using a
 
 | Component | Version |
 |---|---|
-| Minecraft Java Edition | 26.3 |
+| Minecraft Java Edition | 26.4 |
 | Fabric Loader | 0.20.1 or newer |
 | Fabric API | 0.165.2+26.3 or newer |
 | Java | 25+ |
@@ -60,7 +60,7 @@ On first launch the mod creates `config/bedtime.json`:
 {
   "voteDurationSeconds": 15,
   "cooldownSeconds": 15,
-  "thresholdPercent": 49,
+  "thresholdPercent": 51,
   "includeCreative": true,
   "_comment": "Sleepers count as yes votes. thresholdPercent is a percentage of all online non-spectator players; required yes votes are rounded up."
 }
@@ -70,7 +70,7 @@ On first launch the mod creates `config/bedtime.json`:
 |---|---:|---:|---|
 | `voteDurationSeconds` | 15 | 1–600 | How long a vote stays open. |
 | `cooldownSeconds` | 15 | 0–600 | Delay after a failed vote before retrying. |
-| `thresholdPercent` | 49 | 1–100 | Percentage of players that must count as yes. |
+| `thresholdPercent` | 51 | 1–100 | Percentage of players that must count as yes. |
 | `includeCreative` | true | true/false | Count creative players and let them vote. |
 
 Invalid values fall back to defaults or are clamped to the allowed range. Run
